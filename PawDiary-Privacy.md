@@ -213,9 +213,8 @@ We encourage users to review this policy periodically.
 If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:
 
 **Application:** Paw Diary  
-**Developer:** [Your Company / Developer Name]  
-**Email:** [Your Support Email]  
-**Website:** [Your Website URL]
+**Developer:** Kasvix
+**Email:** kajal4works@gmail.com  
 
 ---
 
