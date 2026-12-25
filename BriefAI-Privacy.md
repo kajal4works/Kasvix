@@ -204,6 +204,6 @@ For questions, privacy concerns or data-related requests, contact:
 
 **Developer:** Kasvix  
 **Application:** Brief AI  
-**Email:** [kajal4works@gmail.com]  
+**Email:** kajal4works@gmail.com
 
 By using BriefAI, you acknowledge that you have read this Privacy Policy.
