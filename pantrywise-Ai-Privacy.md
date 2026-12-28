@@ -1,155 +1,214 @@
 # PRIVACY POLICY
-**PantryWise AI – Smart Kitchen & Food Manager**
+**Pantry AI: Food & Nutrition – PantryWise AI**
 
-Effective Date: November 7, 2026
+Effective Date: December 28, 2026
 
-Last Updated: November 7, 2026
+Last Updated: December 28, 2026
 
-PantryWise AI ("we", "our", or "the App") respects your privacy. This Privacy Policy explains how information is handled when you use PantryWise AI.
+PantryWise AI ("we", "our", or "the App"), published by Kasvix, respects your privacy. This Privacy Policy explains how information is collected, stored, processed and used when you use the application.
 
-Our goal is to provide a privacy-focused kitchen management experience with offline functionality and on-device AI processing wherever supported.
+Our goal is to provide a privacy-focused food, pantry and nutrition management experience with offline functionality and on-device processing wherever supported.
 
 ## 1. INFORMATION WE HANDLE
 
-Depending on the features you use, the App may store the following information:
+Depending on the features you use, the App may store or process the following information.
 
-**Pantry and Food Inventory**
+**A. Pantry and Food Inventory**
 - Food item names and categories.
 - Ingredient quantities and measurement units.
 - Purchase and expiry dates.
 - Storage locations.
 - Product names, brands and barcodes.
 - Grocery prices and shopping history.
+- Food consumption and waste records.
 
-**User Preferences**
+**B. Nutrition and Personal Preferences**
+- Age, if provided.
+- Height and current weight.
+- Target weight and nutrition goals.
+- Daily calorie and macronutrient targets.
 - Dietary preferences.
-- Preferred cuisines.
-- Serving sizes and household preferences.
-- Favorite recipes and meal plans.
-- Notification preferences.
+- Food allergies and dietary restrictions.
+- Food diary entries and meal history.
+- Water intake records.
+- Nutrition and weight progress.
 
-**Photos and Camera Information**
+**C. Photos and Camera Information**
 - Food photographs captured using the camera.
-- Product label images.
+- Images selected from your photo library.
+- Product and nutrition label images.
 - Barcode scanning information.
 - Text extracted from food packaging.
+- Food recognition results.
 
-**AI Assistant Information**
-- Questions entered into the AI cooking assistant.
-- Saved conversations and generated recipe suggestions.
-- Locally processed food recognition results.
+**D. AI Assistant Information**
+- Questions entered into the AI cooking or nutrition assistant.
+- Saved conversations, where supported.
+- Generated recipes and meal recommendations.
+- Ingredient substitutions.
+- Food recognition and nutritional estimation results.
 
-This information is used to provide the App's features and is stored locally on your device wherever supported.
+This information is used to provide the features you request. Where supported, information is processed and stored locally on your device.
 
-## 2. ON-DEVICE PROCESSING AND OFFLINE AI
+## 2. ON-DEVICE PROCESSING AND OFFLINE FUNCTIONALITY
 
-PantryWise AI is designed to operate offline wherever possible.
+PantryWise AI is designed to support offline-first functionality.
 
-Depending on your device and installed AI models:
-- Food recognition may be performed using on-device machine learning.
+Depending on device compatibility and available models:
+
+- Food recognition may use on-device machine learning.
 - Product labels and expiry dates may be processed using Apple's Vision framework.
-- Recipe recommendations may use locally stored recipe and ingredient databases.
+- Food photographs may be analyzed using compatible on-device models.
+- Recipe recommendations may use locally available recipe and ingredient databases.
 - AI cooking assistance may use compatible on-device language models.
+- Pantry inventory and saved nutrition records may be stored locally.
 
-We do not send your pantry information, food photographs or AI conversations to external AI providers for processing as part of the offline AI functionality.
+Some services, including online product lookups, external nutrition databases and optional internet-based functionality, may require an internet connection.
 
-Some optional services or features may require an internet connection.
+When an external service is used, the information necessary to complete the requested operation may be transmitted to that service.
 
-## 3. CAMERA AND PHOTO ACCESS
+We do not claim that every feature operates entirely offline. The availability of offline processing depends on the specific feature, device and installed models.
 
-The App may request camera or photo library access to allow you to:
-- Scan food items.
+## 3. CAMERA AND PHOTO LIBRARY ACCESS
+
+The App may request camera or photo library permissions to allow you to:
+
+- Scan food items and prepared meals.
 - Recognize ingredients.
+- Estimate meal nutritional values.
 - Scan product barcodes.
-- Read food labels.
-- Add product photographs to your inventory.
+- Read nutrition labels.
+- Extract expiry dates.
+- Add product photographs to your pantry.
 
-Camera and photo access are used only for the relevant functionality.
+Camera and photo access is used for the functionality you request.
 
-You can manage these permissions through your device settings.
+You can manage or revoke these permissions through your device settings.
 
-## 4. DATA STORAGE AND SECURITY
+Photographs processed entirely on-device remain subject to the storage and backup behavior of your device. If a feature uses an external processing provider, its relevant data handling will apply as disclosed for that feature.
 
-PantryWise AI is designed to store personal kitchen information locally on your device.
+## 4. NUTRITION AND FOOD INFORMATION
 
-We do not require an account to use the basic pantry management features.
+The App may process food consumption, calorie estimates, nutritional information, weight records and nutrition goals to provide tracking and meal-planning functionality.
 
-Your information may remain stored locally until you delete it or remove the App.
+Food recognition and calorie calculations may involve estimates based on photographs, serving sizes, ingredients and available nutritional databases.
 
-You are responsible for maintaining an appropriate backup of information you wish to preserve.
+These estimates may not always be accurate.
 
-We use reasonable measures to protect locally stored information, but no electronic storage method can be guaranteed to be completely secure.
+You can review and correct available food entries and serving quantities.
 
-## 5. THIRD-PARTY SERVICES
+Nutrition information is intended for general informational purposes and is not a substitute for professional medical or dietary advice.
 
-The App may use Apple-provided services, including:
+## 5. THIRD-PARTY SERVICES AND NUTRITION DATABASES
 
-- Apple App Store.
-- StoreKit 2 for subscriptions and purchases.
-- Apple system camera and photo frameworks.
+Certain features may use third-party services or publicly available food databases to retrieve product or nutritional information.
+
+These may include:
+
+- USDA FoodData Central.
+- Open Food Facts.
+- Apple App Store and StoreKit 2.
+- Apple's camera, photo and machine learning frameworks.
 - Apple notification services.
-- Apple's device-level machine learning frameworks.
 
-Purchases and subscription transactions are handled by Apple. We do not receive your full payment card or banking details through the App.
+When an online nutrition database is accessed, information such as a barcode, product search query or other necessary lookup information may be transmitted to the relevant provider.
 
-Apple may process information according to its own privacy policies and terms.
+The App may also use additional service providers for optional functionality.
 
-If additional third-party services, analytics tools, advertising SDKs or cloud synchronization services are introduced, their relevant data practices will be disclosed and this Privacy Policy will be updated.
+Third-party providers process information according to their own privacy policies and terms.
+
+USDA FoodData Central:
+https://fdc.nal.usda.gov/
+
+Open Food Facts:
+https://world.openfoodfacts.org/
+
+Apple Privacy Policy:
+https://www.apple.com/legal/privacy/
 
 ## 6. SUBSCRIPTIONS AND PURCHASE INFORMATION
 
-PantryWise AI may offer free and premium features through Apple's In-App Purchase system.
+PantryWise AI may offer free and Premium features through Apple's In-App Purchase system.
 
-Subscription purchases, renewals and billing are managed by Apple.
+Subscription options may include Weekly, Monthly and Yearly plans.
 
-We may access subscription entitlement information necessary to determine whether premium functionality is available.
+Purchases, renewals and billing are handled by Apple.
 
-For information about Apple's privacy practices, visit:
+We may access subscription entitlement information necessary to determine whether Premium functionality is available.
 
-https://www.apple.com/legal/privacy/
+We do not receive your complete payment card or banking details through the App.
 
-## 7. NOTIFICATIONS
+## 7. DATA STORAGE AND SECURITY
 
-With your permission, the App may send local notifications relating to:
+PantryWise AI is designed to store personal pantry, food and nutrition information locally wherever supported.
+
+We do not require an account to use the basic pantry management features.
+
+Depending on the functionality used, some information may be transmitted to external services to provide online features.
+
+We use reasonable measures to protect information handled by the App.
+
+However, no electronic storage or transmission method can be guaranteed to be completely secure.
+
+You are responsible for maintaining appropriate backups of information you wish to preserve.
+
+## 8. NOTIFICATIONS
+
+With your permission, the App may send notifications relating to:
 
 - Food expiry reminders.
 - Low-stock ingredients.
 - Meal planning.
 - Grocery shopping.
-- Other kitchen management reminders.
+- Water intake reminders.
+- Other kitchen and nutrition management activities.
 
 You can disable notifications at any time through your device settings.
 
-## 8. DATA RETENTION AND DELETION
+## 9. DATA RETENTION AND DELETION
 
-Your locally stored information remains on your device until you delete it.
+Locally stored information remains on your device until you delete it or remove the App.
 
-You can:
+You may be able to:
+
 - Delete individual pantry items.
 - Remove shopping lists.
-- Delete saved recipes and conversations.
+- Delete saved recipes.
+- Delete food diary entries.
+- Remove nutrition and weight records.
+- Delete saved AI conversations.
 - Clear application data using available settings.
 - Remove the App from your device.
 
-Deleting the App generally removes its locally stored application data, subject to Apple's device backup and operating system behavior.
+Deleting the App generally removes its locally stored application data, subject to Apple's backup and operating system behavior.
 
-## 9. CHILDREN'S PRIVACY
+Information already transmitted to third-party providers may be subject to their respective retention and deletion policies.
 
-PantryWise AI is a general-purpose kitchen management application and is not specifically designed to collect personal information from children.
+## 10. CHILDREN'S PRIVACY
+
+PantryWise AI is a general-purpose food and kitchen management application.
+
+The App does not require account registration for basic pantry functionality.
 
 We do not knowingly collect personal information from children through an account registration system.
 
 If you believe personal information has been collected from a child in a manner inconsistent with applicable law, please contact us.
 
-## 10. INTERNATIONAL USERS
+## 11. INTERNATIONAL USERS AND PRIVACY RIGHTS
 
 PantryWise AI may be used internationally.
 
-Depending on your location, you may have privacy rights under applicable laws, including rights to access, correct, delete or restrict the processing of personal information.
+Depending on your location and applicable law, you may have rights to:
 
-Where applicable, we will respect these rights in accordance with relevant legal requirements.
+- Request access to personal information.
+- Request correction of inaccurate information.
+- Request deletion of personal information.
+- Object to or restrict certain processing.
+- Withdraw consent where processing is based on consent.
 
-## 11. CHANGES TO THIS PRIVACY POLICY
+Requests may be submitted using the contact information below.
+
+## 12. CHANGES TO THIS PRIVACY POLICY
 
 We may update this Privacy Policy when features, technologies or applicable legal requirements change.
 
@@ -157,13 +216,14 @@ The updated version will be published with a revised effective date.
 
 We encourage users to review this page periodically.
 
-## 12. CONTACT US
+## 13. CONTACT US
 
-For questions, privacy concerns or requests relating to this Privacy Policy, contact:
+For privacy questions, concerns or requests relating to this Privacy Policy, contact:
 
-* **Developer / Publisher:** Kasvix
-* **Email:** kajal4works@gmail.com
+**Developer / Publisher:** Kasvix
+
+**Email:** kajal4works@gmail.com
 
 ---
 
-By using PantryWise AI, you acknowledge that you have read this Privacy Policy.
+By using Pantry AI, you acknowledge that you have read this Privacy Policy.
